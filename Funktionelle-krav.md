@@ -33,15 +33,23 @@ fejl?
 
 EKSTRA FUNKTIONER:
 Der kan tænkes en masse ekstra features ind, som fx (ikke prioriteret rækkefølge)
-• En bruger vil gerne søge efter film, der har rating større end 8,5
-• En bruger vil gerne søge efter film fra 80’erne
-• Der skal kunne tilføjes og fjernes kategorier på en nem måde, fx ”Christmas”
+
+1e En bruger vil gerne søge efter film, der har rating større end 8,5
+
+2e En bruger vil gerne søge efter film fra 80’erne
+
+3e Der skal kunne tilføjes og fjernes kategorier på en nem måde, fx ”Christmas”
 eller ”Halloween”
-• Der skal kunne tilføjes film, serier, sæsoner og episoder hvis brugeren er
+
+4e Der skal kunne tilføjes film, serier, sæsoner og episoder hvis brugeren er
 administrator
-• Data om brugeres lister skrives ned i en fil, når programmet lukkes.
-• En bruger kan være klassificeret som ”barn” og må således kun se film i
+
+5e Data om brugeres lister skrives ned i en fil, når programmet lukkes.
+
+6e En bruger kan være klassificeret som ”barn” og må således kun se film i
 kategorien ”Family”
-• Der skal kunne tilføjes nye typer medier, som fx e-bøger, lydbøger eller spil
-• I kan lave en grafisk brugergrænseflade med Processing eller med Java Swing
+
+7e Der skal kunne tilføjes nye typer medier, som fx e-bøger, lydbøger eller spil
+
+8e I kan lave en grafisk brugergrænseflade med Processing eller med Java Swing
 eller Java FX
