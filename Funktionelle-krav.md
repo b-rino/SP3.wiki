@@ -7,9 +7,9 @@ Der er følgende krav til systemet:
 
 2. Der skal være en hovedmenu (i tekst), hvor brugeren kan vælge mellem at
 *. Søge efter en bestemt film
-*. o Søge alle film i en kategori
-*. o Se sin liste over sete film
-*. o Se sin liste over gemte film
+*.  Søge alle film i en kategori
+*.  Se sin liste over sete film
+*.  Se sin liste over gemte film
 
 3. Når brugeren får præsenteret en liste over alle film i en kategori, alle sete film
 eller alle gemte film, skal brugeren kunne vælge én af filmene
